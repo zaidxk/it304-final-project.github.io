@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{{ page.title }} | {{ site.title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+    <header class="page-header">
+        <h1 class="project-name">Abridge - AI in Healthcare</h1>
+        <h2 class="project-tagline">IT 304 Final Project</h2>
+        <nav>
+            <a href="{{ '/index.html' | relative_url }}" class="btn">Home</a>
+            <a href="{{ '/upmc.html' | relative_url }}" class="btn">UPMC</a>
+            <a href="{{ '/kaiser.html' | relative_url }}" class="btn">Kaiser Permanente</a>
+            <a href="{{ '/research.html' | relative_url }}" class="btn">Research</a>
+            <a href="{{ '/social-impact.html' | relative_url }}" class="btn">Social Impact</a>
+            <a href="{{ '/ethics.html' | relative_url }}" class="btn">Ethical Lens</a>
+            <a href="{{ '/discussion.html' | relative_url }}" class="btn">Critical Discussion</a>
+            <a href="{{ '/community.html' | relative_url }}" class="btn">Community Information</a>
+            <a href="{{ '/references.html' | relative_url }}" class="btn">References</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        {{ content }}
+
+        <footer class="site-footer">
+            <span class="site-footer-owner">
+                IT 304 Final Project | George Mason University
+            </span>
+
+            <span class="site-footer-credits">
+                Created using GitHub Pages and the
+                <a href="https://github.com/pages-themes/cayman">
+                    Cayman Theme
+                </a>.
+            </span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
